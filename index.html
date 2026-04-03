@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SoomoonNerd Store</title>
+
+<style>
+body{margin:0;font-family:Arial;background:#f5f5f5}
+
+/* HEADER */
+header{
+display:flex;
+justify-content:space-between;
+padding:15px;
+background:#fff;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.menu-btn{font-size:25px;cursor:pointer}
+
+/* MENU */
+.menu{
+position:fixed;
+top:0;
+left:-100%;
+width:260px;
+height:100%;
+background:#fff;
+transition:0.3s;
+padding:20px;
+z-index:1000;
+}
+
+.menu.active{left:0}
+
+.close{font-size:25px;cursor:pointer}
+
+.menu a{
+display:block;
+margin:15px 0;
+text-decoration:none;
+color:#000;
+}
+
+/* PERFIL */
+.container{
+text-align:center;
+padding:20px;
+background:#fff;
+}
+
+.profile img{
+width:90px;
+border-radius:50%;
+}
+
+.verified{
+width:18px;
+vertical-align:middle;
+}
+
+.subtitle{
+color:#666;
+font-size:14px;
+}
+
+/* PRODUTOS */
+.section{padding:15px}
+
+.produto{
+background:#fff;
+padding:12px;
+margin-bottom:10px;
+border-radius:10px;
+}
+
+.btn{
+  display:block;
+  width:100%;
+  margin-top:10px;
+  padding:12px;
+  background:#000;
+  color:#fff;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:bold;
+  text-align:center;
+}
+
+.produto img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:10px;
+  padding:8px 15px;
+  background:#25D366;
+  color:#fff;
+  border-radius:5px;
+  text-decoration:none;
+}
+
+.preco{color:green;font-weight:bold}
+
+.btn{
+display:inline-block;
+margin-top:5px;
+padding:8px;
+background:black;
+color:#fff;
+text-decoration:none;
+border-radius:5px;
+}
+
+/* CAROUSEL */
+.carousel{
+display:flex;
+overflow-x:auto;
+gap:10px;
+padding:10px;
+}
+
+.item{
+min-width:200px;
+background:#fff;
+padding:10px;
+border-radius:10px;
+text-align:center;
+}
+
+.item img{
+width:100%;
+border-radius:10px;
+}
+
+/* BOTÕES FIXOS */
+.fixo{
+position:fixed;
+bottom:15px;
+right:15px;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.fixo a{
+padding:10px;
+border-radius:50px;
+color:#fff;
+text-decoration:none;
+}
+
+.suporte{background:#007bff}
+.vendedor{background:#28a745}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="menu-btn" onclick="abrirMenu()">☰</div>
+<div><b>Loja</b></div>
+</header>
+
+<div class="menu" id="menu">
+<div class="close" onclick="fecharMenu()">✖</div>
+<a href="https://wa.me/557192793089?text=oi⁠�" target="_blank">Sistema de Afilhados </a>
+<a href="https://youtube.com/@yosoomon?si=DU5OVBFPIYqaYh6I" target="_blank">Canal no Youtube</a>
+<a href="https://yodaviitl-netizen.github.io/Refer-ncias/" target="_blank">📌 Referências</a>
+</div>
+
+<!-- PERFIL -->
+<div class="container">
+<div class="profile">
+<img src="https://files.catbox.moe/8hqsz4.png">
+<h1>
+SoomoonNerd
+<svg class="verified" viewBox="0 0 24 24" fill="#1da1f2">
+<path d="M22 12l-2.12-2.12.3-2.83-2.83-.3L16 4l-2.12 2.12L12 4 9.88 6.12 7 4l-.3 2.83L4 9.88 6.12 12 4 14.12l2.12 2.12-.3 2.83 2.83.3L12 20l2.12-2.12L16 20l2.12-2.12 2.83.3.3-2.83L20 14.12 22 12zm-12 3l-3-3 1.41-1.41L10 12.17l4.59-4.59L16 9l-6 6z"/>
+</svg>
+</h1>
+<div class="subtitle">👨‍💻 Criador / Desenvolvedor</div>
+</div>
+</div>
+
+<!-- PRIMEIROS PRODUTOS -->
+<div class="section" id="bots">
+<h2>Bots & Diversos</h2>
+
+<div class="produto">
+  <img src="https://files.catbox.moe/f662e7.png">
+  <p>Bot pro seu grupo, cheio de comandos com menu diversão e admnistração pro seu grupo de amigos, com aluguel de 5,20 mensalmente com direitos a escolher comandos, mais informações entre em contato </p>
+  <span class="preco">R$5,20</span><br>
+  <a class="btn" href="https://wa.me/557192793089">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://files.catbox.moe/j60d11.png">
+  <p>Seu bot com mais de 150 comandos do seu jeito totalmente editavel do jeito que você quiser para atendimento automatico, vendas, grupos de divulgação, admnistração, diversão é muito mais tudo isso em apenas 1 unico bot, por:</p>
+  <span class="preco">R$25,40</span><br>
+  <a class="btn" href="https://wa.me/557192793089">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://files.catbox.moe/ix4bmz.png">
+  <p>Bot de automatização, você aluga o bot para divulgar automaticamente, o bot divulga em mais de 85 grupos diferentes, pode ter um grande auto ganho de seguidores na sua conta, principalmente do Whatsapp e Instagram</p>
+  <span class="preco">R$8,00</span><br>
+  <a class="btn" href="https://wa.me/557192793089">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://files.catbox.moe/s4hmaw.png">
+  <p>Bot de organização de documentos pix automatico, obviamente o robô dos outros catalogos acima fazem isso, mais coloquei aqui pra dar mais informação e um destaque.</p>
+  <span class="preco">R$20,50</span><br>
+  <a class="btn" href="https://wa.me/557192793089">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://files.catbox.moe/7idv3o.png">
+  <p>Robô completo totalmente editavel com mais de 700 comandos, com você podendo escolher cada um deles, com botões/sem, fotos/documentos, sistema totalmente funcionando, suporte 17horas por dia e atualização semanal, servindo para sua empresa de negocios, grupos, divulgação, automatização e muito mais.</p>
+  <span class="preco">R$87,20</span><br>
+  <a class="btn" href="https://wa.me/557192793089">Comprar</a>
+</div>
+
+<div class="produto">
+  <img src="https://files.catbox.moe/a1m6zh.png">
+  <p>Pacote vip, você tem seu bot com quantos comandos quiser, podendo ser atualizado a hora que quiser, a hospedagem ja é incluida junto com o plano, pode ter até 2 bots no seu número conectados ou você recebe um número pra colocar o bot, você escolhe, qualquer erro sera alterado imediatamente</p>
+  <span class="preco">R$72,99</span><br>
+  <a class="btn" href="https://wa.me/557192793089">Comprar</a>
+</div>
+
+</div>
+<!-- CAROUSEL -->
+<h2 style="padding-left:15px;">Novidades</h2>
+<div class="carousel">
+<div class="item"><img src="https://files.catbox.moe/8vqz8u.png"><p>Primeira compra você paga 16,00 por um bot totalmente editavel, max 80 comandos/tirando os comandos basicos que vem.</p></div>
+<div class="item"><img src="https://files.catbox.moe/3duujt.png"><p>Você tem 25% de desconto na sua primeira compra de qualquer item da loja.</p></div>
+<div class="item"><img src="https://files.catbox.moe/3cfmcv.png"><p>Sistema de afilhados, você vai no número do suporte, ele vai te dar um link com seu id, você pode compartilhar, se seu parceiro clicar no link, e fazer uma compra você recebe 40% do que ele pagou no item da loja</p></div>
+<div class="item"><img src="https://files.catbox.moe/i7dk77.png"><p>Compre o produto e pague so metade de outro item ex: Bot personalizado R$16 + 72,99 pacote Vip, você vai pagar R$52,50  </p></div>
+<div class="item"><img src="https://files.catbox.moe/qquap8.png"><p>Veja avaliações e referencias clicando no menu lateral em cima a sua esquerda, você será direcionado automaticamente, lá terá mais informações</p></div>
+</div>
+
+<!-- RESTO -->
+<div class="section">
+<h2>WhatsApp</h2>
+<div class="produto">+250 seguidores em canal do Whatsapp, você escolhe se quer no seu canal ou quer o canal pronto, os seguidores são permanente— <span class="preco">R$9,15</span></div>
+<div class="produto">+500 seguidores do Whatsapp, você escolhe se quer no seu canal ou quer o canal pronto, os seguidores são permanente — <span class="preco">R$14,60</span></div>
+<div class="produto">+1000 membros do Whatsapp, você escolhe se quer no seu canal ou quer o canal pronto, os seguidores são permanente — <span class="preco">R$24,99</span></div>
+
+<h2>Instagram</h2>
+<div class="produto">+100 seguidores do Instagram, você escolhe se quer no seu perfil ou quer o canal pronto, os seguidores são permanente, podem ser via bot ou pessoas reais, você escolhe. — <span class="preco">R$2,50</span></div>
+<div class="produto">+500 seguidores Instagram, você escolhe se quer no seu perfil ou quer o canal pronto, os seguidores são permanente, podem ser via bot ou pessoas reais, você escolhe. — <span class="preco">R$11,30</span></div>
+<div class="produto">+1000 seguidores seguidores Instagram, você escolhe se quer no seu perfil ou quer o canal pronto, os seguidores são permanente, podem ser via bot ou pessoas reais, você escolhe. — <span class="preco">R$18,99</span></div>
+
+<h2>TikTok</h2>
+<div class="produto">+500 seguidores Tiktok você escolhe se quer no seu perfil ou quer o perfil ja pronto, os seguidores são permanente, podem ser via bot ou pessoas reais, você escolhe, não so seguidores como pessoas em live ativa, curtidas, comentarios normal e verificasas, o valor não é o mesmo dos seguidores — <span class="preco">R$8,40</span></div>
+<div class="produto">+5000 views — <span class="preco">R$3,00</span></div>
+</div>
+
+<!-- BOTÕES -->
+<div class="fixo">
+<a class="suporte" href="https://wa.me/5571987244913">Suporte</a>
+<a class="vendedor" href="https://wa.me/557192793089">Comprar</a>
+</div>
+
+<div class="menu">
+
+  <span class="close-btn" onclick="fecharMenu()">✖</span>
+
+  <a href="#bots">🛒 Produtos</a>
+
+  <a href="https://wa.me/5571SEUNUMERO">💬 Suporte</a>
+
+  <a href="https://wa.me/5571SEUNUMERO">📞 Contato</a>
+
+  <a href="https://yodaviitl-netizen.github.io/Refer-ncias/" target="_blank">📌 Referências</a>
+
+</div>
+
+<script>
+function comprar(produto){
+  let numero = "5571999999999"; // COLOCA SEU NUMERO AQUI
+  let mensagem = encodeURIComponent("Olá, quero comprar: " + produto);
+  let link = "https://wa.me/" + numero + "?text=" + mensagem;
+  window.open(link, "_blank");
+}
+
+// MENU
+function abrirMenu(){
+  document.querySelector('.menu').classList.add('active');
+}
+
+function fecharMenu(){
+  document.querySelector('.menu').classList.remove('active');
+}
+</script>
+
+<script>
+function abrirMenu(){
+document.getElementById("menu").classList.add("active")
+}
+
+function fecharMenu(){
+document.getElementById("menu").classList.remove("active")
+}
+</script>
+
+</body>
+</html>
